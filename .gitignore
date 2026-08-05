@@ -1,0 +1,27 @@
+__pycache__/
+*.py[cod]
+
+# Temporary video and audio
+*.mp4
+*.mov
+*.mkv
+*.avi
+*.webm
+*.mp3
+*.wav
+*.m4a
+*.aac
+*.flac
+*.ogg
+
+# Task manifests and partial outputs
+wechat-video-*.json
+*.manifest.json
+*.partial
+*.tmp
+*.log
+
+# Local credentials and environment overrides
+.env
+.env.*
+!.env.example

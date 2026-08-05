@@ -1,0 +1,4 @@
+interface:
+  display_name: "视频号文案提取"
+  short_description: "解析视频号链接、本地转写并规范归档到 Obsidian"
+  default_prompt: "Use $extract-wechat-video-copy to extract this WeChat Channels video copy and save a reviewed Obsidian note."
